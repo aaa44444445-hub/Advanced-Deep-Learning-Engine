@@ -10,7 +10,7 @@ A comprehensive, production-ready Machine Learning Operations (MLOps) pipeline. 
 *   **Robust Configuration Management:** Uses Python `dataclasses` to strictly type and manage Model, Training, and Export configurations (`16-mixed` precision, `mlflow`/`wandb` trackers)[cite: 16, 17].
 *   **Automated Verification:** The pipeline includes built-in verification steps to test ONNX model integrity and validate FastAPI endpoints (`/health`, `/predict`, `/explain`) via `TestClient` before deployment[cite: 15].
 
-## 🛠️ Tech Stack & Dependencies
+ Tech Stack & Dependencies
 *   **Deep Learning:** PyTorch (>=2.0.0), PyTorch Lightning[cite: 17]
 *   **Model Serving & Export:** ONNX, ONNX Runtime, FastAPI, Uvicorn, Pydantic[cite: 17]
 *   **Experiment Tracking:** MLflow, Weights & Biases (W&B)[cite: 16, 17]
